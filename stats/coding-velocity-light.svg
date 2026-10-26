@@ -11,11 +11,11 @@
   </style>
   <rect class="bg" width="760" height="130" rx="10"/>
 <text x="20.0" y="20" class="label">LOC / active day</text>
-<text x="20.0" y="42" class="value">3,734</text>
-<text x="20.0" y="57" class="delta">▲ 240% vs prior yr</text>
-<path d="M 20.0 101.7 L 53.9 97.8 L 87.8 101.7 L 121.7 106.0 L 155.6 98.4 L 189.5 68.0" class="spark"/>
+<text x="20.0" y="42" class="value">3,668</text>
+<text x="20.0" y="57" class="delta">▲ 234% vs prior yr</text>
+<path d="M 20.0 101.6 L 53.9 97.7 L 87.8 101.6 L 121.7 106.0 L 155.6 98.2 L 189.5 68.0" class="spark"/>
 <circle cx="189.5" cy="68.0" r="2.8" class="spark-dot"/>
-<text x="20.0" y="93.7" text-anchor="start" class="point">811</text>
+<text x="20.0" y="93.6" text-anchor="start" class="point">811</text>
 <text x="203.5" y="20" class="label">Median commit size</text>
 <text x="203.5" y="42" class="value">46</text>
 <text x="203.5" y="57" class="delta">▲ 15% vs prior yr</text>
@@ -26,7 +26,7 @@
 <text x="387.0" y="20" class="label">Commits / active day</text>
 <text x="387.0" y="42" class="value">12.2</text>
 <text x="387.0" y="57" class="delta">▲ 199% vs prior yr</text>
-<path d="M 387.0 83.7 L 420.9 86.2 L 454.8 80.0 L 488.7 94.7 L 522.6 106.0 L 556.5 68.0" class="spark"/>
+<path d="M 387.0 83.7 L 420.9 86.2 L 454.8 79.9 L 488.7 94.7 L 522.6 106.0 L 556.5 68.0" class="spark"/>
 <circle cx="556.5" cy="68.0" r="2.8" class="spark-dot"/>
 <text x="387.0" y="94.7" text-anchor="start" class="point">8.9</text>
 <line x1="380.0" x2="380.0" y1="14" y2="106" class="div"/>
