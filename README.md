@@ -9,7 +9,7 @@
   <img alt="Coding velocity by year" src="stats/coding-velocity-light.svg">
 </picture>
 
-🔥 Active on 15 of the last 30 days &nbsp;·&nbsp; _last updated 2026-11-02_
+🔥 Active on 11 of the last 30 days &nbsp;·&nbsp; _last updated 2026-11-09_
 <!-- CHART:END -->
 
 <details>
