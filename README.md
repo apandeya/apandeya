@@ -9,7 +9,7 @@
   <img alt="Coding velocity by year" src="stats/coding-velocity-light.svg">
 </picture>
 
-🔥 Active on 11 of the last 30 days &nbsp;·&nbsp; _last updated 2026-11-09_
+🔥 Active on 8 of the last 30 days &nbsp;·&nbsp; _last updated 2026-11-23_
 <!-- CHART:END -->
 
 <details>
@@ -23,7 +23,7 @@
 | 2023 | 1,789 | 150,224 | 185 | 812 | 6 | 84 | 29 |
 | 2024 | 879 | 59,475 | 135 | 441 | 4 | 67.7 | 26 |
 | 2025 | 479 | 128,577 | 117 | 1,099 | 40 | 268.4 | 23 |
-| 2026 \* | 1,775 | 529,033 | 145 | 3,649 | 46 | 298 | 46 |
+| 2026 \* | 1,810 | 539,009 | 151 | 3,570 | 47 | 297.8 | 49 |
 
 \* partial year
 <!-- STATS:END -->
