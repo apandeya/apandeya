@@ -11,29 +11,29 @@
   </style>
   <rect class="bg" width="760" height="130" rx="10"/>
 <text x="20.0" y="20" class="label">LOC / active day</text>
-<text x="20.0" y="42" class="value">4,498</text>
-<text x="20.0" y="57" class="delta">▲ 309% vs prior yr</text>
-<path d="M 20.0 102.5 L 53.9 99.4 L 87.8 102.5 L 121.7 106.0 L 155.6 99.8 L 189.5 68.0" class="spark"/>
+<text x="20.0" y="42" class="value">4,965</text>
+<text x="20.0" y="57" class="delta">▲ 352% vs prior yr</text>
+<path d="M 20.0 102.9 L 53.9 100.1 L 87.8 102.9 L 121.7 106.0 L 155.6 100.5 L 189.5 68.0" class="spark"/>
 <circle cx="189.5" cy="68.0" r="2.8" class="spark-dot"/>
-<text x="20.0" y="94.5" text-anchor="start" class="point">811</text>
+<text x="20.0" y="94.9" text-anchor="start" class="point">811</text>
 <text x="203.5" y="20" class="label">Median commit size</text>
-<text x="203.5" y="42" class="value">53</text>
-<text x="203.5" y="57" class="delta">▲ 32% vs prior yr</text>
-<path d="M 203.5 104.4 L 237.4 104.4 L 271.3 104.4 L 305.2 106.0 L 339.1 78.1 L 373.0 68.0" class="spark"/>
+<text x="203.5" y="42" class="value">47</text>
+<text x="203.5" y="57" class="delta">▲ 18% vs prior yr</text>
+<path d="M 203.5 104.2 L 237.4 104.2 L 271.3 104.2 L 305.2 106.0 L 339.1 74.2 L 373.0 68.0" class="spark"/>
 <circle cx="373.0" cy="68.0" r="2.8" class="spark-dot"/>
-<text x="203.5" y="96.4" text-anchor="start" class="point">6</text>
+<text x="203.5" y="96.2" text-anchor="start" class="point">6</text>
 <line x1="196.5" x2="196.5" y1="14" y2="106" class="div"/>
 <text x="387.0" y="20" class="label">Commits / active day</text>
-<text x="387.0" y="42" class="value">12.0</text>
-<text x="387.0" y="57" class="delta">▲ 194% vs prior yr</text>
-<path d="M 387.0 83.1 L 420.9 85.7 L 454.8 79.3 L 488.7 94.4 L 522.6 106.0 L 556.5 68.0" class="spark"/>
+<text x="387.0" y="42" class="value">12.9</text>
+<text x="387.0" y="57" class="delta">▲ 215% vs prior yr</text>
+<path d="M 387.0 85.4 L 420.9 87.7 L 454.8 81.9 L 488.7 95.6 L 522.6 106.0 L 556.5 68.0" class="spark"/>
 <circle cx="556.5" cy="68.0" r="2.8" class="spark-dot"/>
-<text x="387.0" y="94.1" text-anchor="start" class="point">8.9</text>
+<text x="387.0" y="96.4" text-anchor="start" class="point">8.9</text>
 <line x1="380.0" x2="380.0" y1="14" y2="106" class="div"/>
 <text x="570.5" y="20" class="label">Repos touched</text>
-<text x="570.5" y="42" class="value">50</text>
-<text x="570.5" y="57" class="delta">▲ 117% vs prior yr</text>
-<path d="M 570.5 106.0 L 604.4 93.3 L 638.3 88.5 L 672.2 91.4 L 706.1 94.3 L 740.0 68.0" class="spark"/>
+<text x="570.5" y="42" class="value">54</text>
+<text x="570.5" y="57" class="delta">▲ 135% vs prior yr</text>
+<path d="M 570.5 106.0 L 604.4 94.5 L 638.3 90.1 L 672.2 92.7 L 706.1 95.4 L 740.0 68.0" class="spark"/>
 <circle cx="740.0" cy="68.0" r="2.8" class="spark-dot"/>
 <text x="570.5" y="98.0" text-anchor="start" class="point">11</text>
 <line x1="563.5" x2="563.5" y1="14" y2="106" class="div"/>
